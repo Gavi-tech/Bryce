@@ -1,1 +1,3 @@
 # Bryce
+
+The bot
